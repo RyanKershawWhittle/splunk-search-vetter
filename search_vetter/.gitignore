@@ -1,0 +1,9 @@
+local/
+*.pyc
+__pycache__/
+.pytest_cache/
+.coverage
+htmlcov/
+*.spl
+*.tar.gz
+*.tgz

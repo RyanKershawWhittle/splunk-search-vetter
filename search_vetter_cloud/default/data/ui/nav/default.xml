@@ -1,0 +1,8 @@
+<nav search_view="search">
+  <view name="search" default="true" />
+  <saved>
+    <collection label="Vetting Reports">
+      <view source="unclassified" match="Search Vetter" />
+    </collection>
+  </saved>
+</nav>

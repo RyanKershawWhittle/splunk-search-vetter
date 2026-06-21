@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "2.0.0",
+  "info": {
+    "title": "Search Vetter",
+    "id": {
+      "group": null,
+      "name": "search_vetter",
+      "version": "1.4.0"
+    },
+    "author": [
+      {
+        "name": "Splunk Admin Team",
+        "email": null,
+        "company": null
+      }
+    ],
+    "releaseDate": null,
+    "description": "Passive vetting of scheduled saved searches and dashboards. Detects SPL anti-patterns and scheduling cost issues; writes findings to a dedicated index where a companion saved search emails owners via action.email.",
+    "classification": {
+      "intendedAudience": "Administrators",
+      "categories": [],
+      "developmentStatus": "Production/Stable"
+    },
+    "commonInformationModels": null,
+    "license": {
+      "name": null,
+      "text": null,
+      "uri": null
+    },
+    "privacyPolicy": {
+      "name": null,
+      "text": null,
+      "uri": null
+    },
+    "releaseNotes": {
+      "name": null,
+      "text": null,
+      "uri": null
+    }
+  },
+  "dependencies": null,
+  "tasks": null,
+  "inputGroups": null,
+  "incompatibleApps": null,
+  "platformRequirements": null,
+  "supportedDeployments": [
+    "_standalone",
+    "_distributed",
+    "_search_head_clustering"
+  ],
+  "targetWorkloads": [
+    "_search_heads"
+  ]
+}

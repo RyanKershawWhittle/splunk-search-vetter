@@ -1,0 +1,15 @@
+<dashboard version="1.1">
+  <label>Bad Dashboard</label>
+  <row>
+    <panel><single><search><query>index=web | stats count</query></search></single></panel>
+    <panel><single><search><query>index=web sourcetype=access | stats count</query></search></single></panel>
+    <panel><single><search><query>index=web status=200 | stats count</query></search></single></panel>
+    <panel><single><search><query>index=web status=404 | stats count</query></search></single></panel>
+  </row>
+  <row>
+    <panel><single><search><query>index=web status=500 | stats count</query></search></single></panel>
+    <panel><single><search><query>index=web method=GET | stats count</query></search></single></panel>
+    <panel><single><search><query>index=web method=POST | stats count</query></search></single></panel>
+    <panel><single><search><query>index=web | top user</query></search></single></panel>
+  </row>
+</dashboard>

@@ -1,0 +1,12 @@
+[]
+access = read : [ * ], write : [ admin, sc_admin ]
+export = system
+
+[collections/vetting_state]
+export = system
+
+[transforms/vetting_state_lookup]
+export = system
+
+[savedsearches]
+export = system

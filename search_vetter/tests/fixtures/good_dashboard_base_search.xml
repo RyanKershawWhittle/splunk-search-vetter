@@ -1,0 +1,10 @@
+<dashboard version="1.1">
+  <label>Good Dashboard</label>
+  <search id="base_web">
+    <query>index=web earliest=-1h latest=now | stats count by status, method</query>
+  </search>
+  <row>
+    <panel><single><search base="base_web"><query>| stats sum(count) as total</query></search></single></panel>
+    <panel><single><search base="base_web"><query>| search status=500 | stats sum(count) as errors</query></search></single></panel>
+  </row>
+</dashboard>

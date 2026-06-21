@@ -1,0 +1,28 @@
+﻿# Splunk local overrides (environment-specific, never commit)
+local/
+*.local.conf
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Build/package artifacts
+*.tar.gz
+*.zip
+*.spl
+production-package/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Test artefacts
+*.log
+validation_output.html
+VALIDATION-*.md
